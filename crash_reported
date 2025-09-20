@@ -1,0 +1,8 @@
+20002===multispace===io.audiosmaxs.bassboostermusid===12===64===java.lang.SecurityException: Need android.permission.BLUETOOTH_CONNECT permission for android.content.AttributionSource@a5aeb569: HeadsetService
+com.android.bluetooth.Utils.checkPermissionForDataDelivery(Utils.java:617)
+com.android.bluetooth.Utils.checkConnectPermissionForDataDelivery(Utils.java:649)
+com.android.bluetooth.hfp.HeadsetService$BluetoothHeadsetBinder.getService(HeadsetService.java:596)
+com.android.bluetooth.hfp.HeadsetService$BluetoothHeadsetBinder.getConnectedDevices(HeadsetService.java:640)
+android.bluetooth.IBluetoothHeadset$Stub.onTransact(IBluetoothHeadset.java:279)
+android.os.Binder.execTransactInternal(Binder.java:1392)
+android.os.Binder.execTransact(Binder.java:1299)
